@@ -1,0 +1,256 @@
+{
+  "description": "Frozen D1V1 domain contexts for the 19-benchmark release (13 PDE and 6 ODE tasks). OG-7 uses the later strict D1V1 wording; remaining cases preserve their frozen contexts. Contains no data paths or results.",
+  "cases": [
+    {
+      "task_id": "OG-PDE1",
+      "task_type": "PDE",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x",
+        "y"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 2D geometric interface evolution and surface morphology dynamics. State variable is anonymous: u0(x, y, t) over planar coordinates (x, y) and time t."
+    },
+    {
+      "task_id": "OG-PDE2",
+      "task_type": "PDE",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 1D combustion and thermal ignition experiment in a continuous medium. State variable is anonymous: u0(x, t) over spatial coordinate x and time t."
+    },
+    {
+      "task_id": "OG-PDE3",
+      "task_type": "PDE",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [
+        "x",
+        "y"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 2D microbial aggregation and spatial cellular-biochemical dynamics. State variables are anonymous: u0(x, y, t) and u1(x, y, t) over planar coordinates (x, y) and time t."
+    },
+    {
+      "task_id": "OG-PDE4",
+      "task_type": "PDE",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 1D multiphase fluid transport in porous media and reservoir engineering. State variable is anonymous: u0(x, t) over spatial coordinate x and time t."
+    },
+    {
+      "task_id": "OG-ODE1",
+      "task_type": "ODE",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 2D nonlinear mechanical oscillator and vibration dynamics. State variables are anonymous: u0(t) and u1(t) over time t."
+    },
+    {
+      "task_id": "OG-ODE2",
+      "task_type": "ODE",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 2D single-neuron electrophysiology and cellular excitability modeling. State variables are anonymous: u0(t) and u1(t) over time t."
+    },
+    {
+      "task_id": "OG-ODE3",
+      "task_type": "ODE",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 2D classical mechanics of a nonlinear pendulum experiment in a fluid medium. State variables are anonymous: u0(t) and u1(t) over time t."
+    },
+    {
+      "task_id": "T01",
+      "task_type": "PDE",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 1D spatial ecology and population dynamics. State variables are anonymous: u0(x, t) over spatial coordinate x and time t."
+    },
+    {
+      "task_id": "T02",
+      "task_type": "PDE",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 1D biochemical reaction-transport experiment in a continuous channel. State variables are anonymous: u0(x, t) over spatial coordinate x and time t."
+    },
+    {
+      "task_id": "T03",
+      "task_type": "PDE",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 1D condensed-matter and nonlinear wave pattern formation. State variables are anonymous: u0(x, t) over spatial coordinate x and time t."
+    },
+    {
+      "task_id": "T04",
+      "task_type": "PDE",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 1D continuum transport and traffic or crowd flow along a corridor. State variables are anonymous: u0(x, t) over spatial coordinate x and time t."
+    },
+    {
+      "task_id": "T05",
+      "task_type": "PDE",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 1D spatial ecology of two interacting biological populations. State variables are anonymous: u0(x, t) and u1(x, t) over spatial coordinate x and time t."
+    },
+    {
+      "task_id": "T2D",
+      "task_type": "PDE",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x",
+        "y"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 2D environmental transport and aquatic ecological modeling. State variables are anonymous: u0(x, y, t) over planar coordinates (x, y) and time t."
+    },
+    {
+      "task_id": "T3D",
+      "task_type": "PDE",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x",
+        "y",
+        "z"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 3D porous-media and volumetric physical transport. State variables are anonymous: u0(x, y, z, t) over 3D spatial coordinates (x, y, z) and time t."
+    },
+    {
+      "task_id": "TSC1",
+      "task_type": "PDE",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 1D continuous supply-chain and production-line operations. State variables are anonymous: u0(x, t) and u1(x, t) over line coordinate x and time t."
+    },
+    {
+      "task_id": "TSC2",
+      "task_type": "PDE",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 1D closed-loop circular manufacturing and logistics network. State variables are anonymous: u0(x, t) and u1(x, t) over periodic coordinate x and time t."
+    },
+    {
+      "task_id": "ODE007",
+      "task_type": "ODE",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 1D biological growth and oncology modeling. State variable is anonymous: u0(t) over time t."
+    },
+    {
+      "task_id": "ODE037",
+      "task_type": "ODE",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 2D classical mechanics and nonlinear electrical circuits. State variables are anonymous: u0(t) and u1(t) over time t."
+    },
+    {
+      "task_id": "ODE062",
+      "task_type": "ODE",
+      "fields": [
+        "u0",
+        "u1",
+        "u2",
+        "u3"
+      ],
+      "coordinates": [],
+      "allow_explicit_time": false,
+      "prior_level": "D1V1",
+      "domain_context": "Domain background: 4D neural circuit and gene regulatory network dynamics. State variables are anonymous: u0(t), u1(t), u2(t), and u3(t) over time t."
+    }
+  ]
+}
