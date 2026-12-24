@@ -140,7 +140,7 @@ llm_graphsr/
 │   ├── hypothesis.py
 │   ├── recombine.py           # 结构重组与正交投影粗筛
 │   ├── probes.py
-│   ├── proposal_selection.py  # 无内参 / 含内参双池 NSGA-II
+│   ├── proposal_selection.py  # 无内参 / 含内参双目标非支配排序
 │   ├── fitting.py             # 多起点 VarPro 与 Val 评分
 │   ├── frontier.py
 │   ├── refinement.py          # 在线单步删项
