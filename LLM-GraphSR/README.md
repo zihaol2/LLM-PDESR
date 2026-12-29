@@ -1,11 +1,4 @@
 # LLM-GraphSR
-
-Reproduce the equation-discovery experiments with the numerical
-search and its actual runtime: bounded LM5 probes for roots with at least two
-internal parameters, original static probes for zero/one-parameter roots,
-expression normalization, and ordered mechanism-history feedback. No scientific
-understanding calls or historical experiment results are included.
-
 ## Contents
 
 ```text
