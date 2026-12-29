@@ -1,0 +1,346 @@
+{
+  "files": [
+    {
+      "task_id": "OG-PDE1",
+      "split": "train",
+      "path": "datasets/OG-PDE1/train.npz",
+      "sha256": "4f847e0bc23fff0e3f80a4feef1d888e4407cc14a65e03f674dd754670818371"
+    },
+    {
+      "task_id": "OG-PDE1",
+      "split": "val",
+      "path": "datasets/OG-PDE1/val.npz",
+      "sha256": "bdaf1c46baf3e5b98417be870311bcb78fc617f55f3e487128ce93c49a55c387"
+    },
+    {
+      "task_id": "OG-PDE1",
+      "split": "test",
+      "path": "datasets/OG-PDE1/test.npz",
+      "sha256": "5c85c4624011893bd79b3d001fadb0c7f8037c631efe4a9cca5764beb7ada3ee"
+    },
+    {
+      "task_id": "OG-PDE2",
+      "split": "train",
+      "path": "datasets/OG-PDE2/train.npz",
+      "sha256": "f85c0aac86fcad1c5f1a9aea134ffa8d842887976cb4a1c0b961b6cc42c59f54"
+    },
+    {
+      "task_id": "OG-PDE2",
+      "split": "val",
+      "path": "datasets/OG-PDE2/val.npz",
+      "sha256": "2015138a4857eb158d22ca535baaaf57a78d337daa6ed08dd36046a4671baf75"
+    },
+    {
+      "task_id": "OG-PDE2",
+      "split": "test",
+      "path": "datasets/OG-PDE2/test.npz",
+      "sha256": "688306266b66d754bd2fac1887d6dab6eeeb27fad3e8d86a6ebc4083e51fbe3e"
+    },
+    {
+      "task_id": "OG-PDE3",
+      "split": "train",
+      "path": "datasets/OG-PDE3/train.npz",
+      "sha256": "2744b791669c533224c9198f6c463dbe88c8c8496cca07418e636483a4d8eca4"
+    },
+    {
+      "task_id": "OG-PDE3",
+      "split": "val",
+      "path": "datasets/OG-PDE3/val.npz",
+      "sha256": "29fcde5b99e102bdd05e2d5ffa8ff2b4e737149fa46e64965bfc46fa69a343d2"
+    },
+    {
+      "task_id": "OG-PDE3",
+      "split": "test",
+      "path": "datasets/OG-PDE3/test.npz",
+      "sha256": "dcda980bb392c36e03629aad6c0c4db632172a7bec3f70f1e7850a3d8f22d866"
+    },
+    {
+      "task_id": "OG-PDE4",
+      "split": "train",
+      "path": "datasets/OG-PDE4/train.npz",
+      "sha256": "ccecf1096b2ffa7f86e2eec8b8bd4849b0f8324974a4d37cc7d92025742b868c"
+    },
+    {
+      "task_id": "OG-PDE4",
+      "split": "val",
+      "path": "datasets/OG-PDE4/val.npz",
+      "sha256": "4d12d578ccfec95eab76ef526fb2c17975b3b6bad27e645fa9b988958d13f418"
+    },
+    {
+      "task_id": "OG-PDE4",
+      "split": "test",
+      "path": "datasets/OG-PDE4/test.npz",
+      "sha256": "ce4bc7b3169ad0aff6895b3d4e904bc191aed2d959be6dc87cc34e12eddf9c51"
+    },
+    {
+      "task_id": "OG-ODE1",
+      "split": "train",
+      "path": "datasets/OG-ODE1/train.npz",
+      "sha256": "30a14f13536ef264b7e3486e610442dab32a66c3e72cd4617b1854699e85a048"
+    },
+    {
+      "task_id": "OG-ODE1",
+      "split": "val",
+      "path": "datasets/OG-ODE1/val.npz",
+      "sha256": "149c29176657a61d9b65e16b356ec114e410652a303e209816928604703307fa"
+    },
+    {
+      "task_id": "OG-ODE1",
+      "split": "test",
+      "path": "datasets/OG-ODE1/test.npz",
+      "sha256": "c80c7e79d384119a695f4bd7d0320f1c0a5de011f9c8b63baa114746d7c348f3"
+    },
+    {
+      "task_id": "OG-ODE2",
+      "split": "train",
+      "path": "datasets/OG-ODE2/train.npz",
+      "sha256": "5171ca5e4a3512b839232cf1b49d6012a25c9ba7a8e29d6764dc2ce60576beac"
+    },
+    {
+      "task_id": "OG-ODE2",
+      "split": "val",
+      "path": "datasets/OG-ODE2/val.npz",
+      "sha256": "ff59da7b32e34e64b77b5bb4e3a1dced94267a5546b68615eb97ae35c79e78c0"
+    },
+    {
+      "task_id": "OG-ODE2",
+      "split": "test",
+      "path": "datasets/OG-ODE2/test.npz",
+      "sha256": "1d839f5217cd4b9d9bd8595484992fed15b211fe883133587fd606fb239eaef3"
+    },
+    {
+      "task_id": "OG-ODE3",
+      "split": "train",
+      "path": "datasets/OG-ODE3/train.npz",
+      "sha256": "3f70e9eae864fd3a82fbd8229fab37cbf69bb9186d453ff490044fe0ce81eb01"
+    },
+    {
+      "task_id": "OG-ODE3",
+      "split": "val",
+      "path": "datasets/OG-ODE3/val.npz",
+      "sha256": "185afed715e0eefdcbfecaa22cf75378dc01804355bf3049979c1629102b2e05"
+    },
+    {
+      "task_id": "OG-ODE3",
+      "split": "test",
+      "path": "datasets/OG-ODE3/test.npz",
+      "sha256": "d2cac48921c4753a4c46e9a7b31207e3ab8842c3b8ab9bf8f58cc23712dd0668"
+    },
+    {
+      "task_id": "T01",
+      "split": "train",
+      "path": "datasets/T01/train.npz",
+      "sha256": "b2034d51a7860bd50fc3a872693a99aa54e5e9d4d8dffc0a6fb41d15432ab356"
+    },
+    {
+      "task_id": "T01",
+      "split": "val",
+      "path": "datasets/T01/val.npz",
+      "sha256": "5be710c59e5261fc5a64c42b9a76ce31aaefa447c27e52c238ae884bd2e9ba43"
+    },
+    {
+      "task_id": "T01",
+      "split": "test",
+      "path": "datasets/T01/test.npz",
+      "sha256": "cfac5f053f3d3ef122fb017b768f55204b60bbf235b07fd2c607c665c4893d05"
+    },
+    {
+      "task_id": "T02",
+      "split": "train",
+      "path": "datasets/T02/train.npz",
+      "sha256": "0d92612c376d5967d2eff54a422f063be8f791a7253312ac28bf037f516866d0"
+    },
+    {
+      "task_id": "T02",
+      "split": "val",
+      "path": "datasets/T02/val.npz",
+      "sha256": "eea2282c0c3f031ec028e752b655881eb1ea50ce2dc7696a7a70658ec87581c3"
+    },
+    {
+      "task_id": "T02",
+      "split": "test",
+      "path": "datasets/T02/test.npz",
+      "sha256": "5c7227e7c9bc7bf44f05a1aeda45e7560fa727fc8930f33fe882e3edf206bd4b"
+    },
+    {
+      "task_id": "T03",
+      "split": "train",
+      "path": "datasets/T03/train.npz",
+      "sha256": "85aecdb333105873a17370229baaeaa8201fa56f873f553e73c4e9a3e10f0742"
+    },
+    {
+      "task_id": "T03",
+      "split": "val",
+      "path": "datasets/T03/val.npz",
+      "sha256": "cbe8d62a34881db7f4339fa488ad8d506b15c4d04e8e689ad3436f5ad41926ca"
+    },
+    {
+      "task_id": "T03",
+      "split": "test",
+      "path": "datasets/T03/test.npz",
+      "sha256": "d583064afd11270debfb81fc018774ff222cb2ea25b2c21ccd728c2aa73afcf2"
+    },
+    {
+      "task_id": "T04",
+      "split": "train",
+      "path": "datasets/T04/train.npz",
+      "sha256": "ed8b27182e602561d0a39eec752c72f1c7041e656336b142e8781ad68061400e"
+    },
+    {
+      "task_id": "T04",
+      "split": "val",
+      "path": "datasets/T04/val.npz",
+      "sha256": "e332e28870efa5a7628312a13a7ab26757ff18bddd117ec283534c77311c0829"
+    },
+    {
+      "task_id": "T04",
+      "split": "test",
+      "path": "datasets/T04/test.npz",
+      "sha256": "be97ee1090d0436e5bbe5e4545963298813ca1c1b21c44ec848c5a14b1d82d7b"
+    },
+    {
+      "task_id": "T05",
+      "split": "train",
+      "path": "datasets/T05/train.npz",
+      "sha256": "fa8059f89858a4796ed1c76f54f3ac03fe1222c92150c0e94a872fad6d0eb9b6"
+    },
+    {
+      "task_id": "T05",
+      "split": "val",
+      "path": "datasets/T05/val.npz",
+      "sha256": "f590f4ff79e6cbcf133d866f065942fb6c92f1846a771cad9f69e786998b8fa6"
+    },
+    {
+      "task_id": "T05",
+      "split": "test",
+      "path": "datasets/T05/test.npz",
+      "sha256": "906f433ce10e967e259a1f6cf86ada52ebcf563eb7c30e604c85f3d88958d6c2"
+    },
+    {
+      "task_id": "T2D",
+      "split": "train",
+      "path": "datasets/T2D/train.npz",
+      "sha256": "b563cb3784bbabd89c5ced0286101414a6b81a07ef5c82df56e89cd53ffcf49d"
+    },
+    {
+      "task_id": "T2D",
+      "split": "val",
+      "path": "datasets/T2D/val.npz",
+      "sha256": "7269c2181f6ca49795e5fdc4fe2afa478dd12189afd62962ee50184e5a225156"
+    },
+    {
+      "task_id": "T2D",
+      "split": "test",
+      "path": "datasets/T2D/test.npz",
+      "sha256": "84ab883957ee599929f417d43b41dd583f16c648746cdd0a75b9fe63077bbad3"
+    },
+    {
+      "task_id": "T3D",
+      "split": "train",
+      "path": "datasets/T3D/train.npz",
+      "sha256": "61151adbfc12c9004a366742bce0a1d45960f52bc0a1c0d22ee7181aa423383e"
+    },
+    {
+      "task_id": "T3D",
+      "split": "val",
+      "path": "datasets/T3D/val.npz",
+      "sha256": "ee1aabac7459690f40d16d62c1fcd14313eb4c321352a7b595448de7dadbbefd"
+    },
+    {
+      "task_id": "T3D",
+      "split": "test",
+      "path": "datasets/T3D/test.npz",
+      "sha256": "4a917741360e04eeff01c1fd0f0fbb116f2e334e6091d4a211752c5498b33e56"
+    },
+    {
+      "task_id": "TSC1",
+      "split": "train",
+      "path": "datasets/TSC1/train.npz",
+      "sha256": "5a9fc069f828b5cfcd6ac6f898c584f84bab911da8eb5be6c0a2d7bc765140b7"
+    },
+    {
+      "task_id": "TSC1",
+      "split": "val",
+      "path": "datasets/TSC1/val.npz",
+      "sha256": "0e5cc702489da5302eff3ab15549a48ba2a8678ae0c56a3e6aea895fc8feddd5"
+    },
+    {
+      "task_id": "TSC1",
+      "split": "test",
+      "path": "datasets/TSC1/test.npz",
+      "sha256": "ba19047aaf60b9f35ac47b88c72043823cab53910508fd2c9dea9472b4516a01"
+    },
+    {
+      "task_id": "TSC2",
+      "split": "train",
+      "path": "datasets/TSC2/train.npz",
+      "sha256": "deb03196867dd65dbc55cdaa007d00e1e83b55365273de837bb0b35244ce254b"
+    },
+    {
+      "task_id": "TSC2",
+      "split": "val",
+      "path": "datasets/TSC2/val.npz",
+      "sha256": "3d749b10790671653e668085cc0fe45c1392c5138810fe092f0f214a9ffc5a61"
+    },
+    {
+      "task_id": "TSC2",
+      "split": "test",
+      "path": "datasets/TSC2/test.npz",
+      "sha256": "5a878db0bf7f18e4948d3d5543526fe5f57166a9b65b6fa5e98c78891fa12c82"
+    },
+    {
+      "task_id": "ODE007",
+      "split": "train",
+      "path": "datasets/ODE007/train.npz",
+      "sha256": "0e408702e602d5429bc40b63293d6c1fdba9a9f01b46a70e0600556103d7339e"
+    },
+    {
+      "task_id": "ODE007",
+      "split": "val",
+      "path": "datasets/ODE007/val.npz",
+      "sha256": "b28d5a3d7678965d7d9939d69a9875ea851591f9aaea4048ed5cd35b31b19a00"
+    },
+    {
+      "task_id": "ODE007",
+      "split": "test",
+      "path": "datasets/ODE007/test.npz",
+      "sha256": "d94dd218316231eb14890fc4cd348ac243e9c0c618658acef56b22c978d90174"
+    },
+    {
+      "task_id": "ODE037",
+      "split": "train",
+      "path": "datasets/ODE037/train.npz",
+      "sha256": "20f2c2ba8a2ad06515dde36a619fd6912e489f7b15c29d8b855026ab59863524"
+    },
+    {
+      "task_id": "ODE037",
+      "split": "val",
+      "path": "datasets/ODE037/val.npz",
+      "sha256": "a6bf294e60e741aae5fc3e5344fe7b613bf133c4b395c847695fb8d9bae35a02"
+    },
+    {
+      "task_id": "ODE037",
+      "split": "test",
+      "path": "datasets/ODE037/test.npz",
+      "sha256": "88226638b711a94c1061419c2c07d2370e2263ce6f499f3ca257f6cd5a935661"
+    },
+    {
+      "task_id": "ODE062",
+      "split": "train",
+      "path": "datasets/ODE062/train.npz",
+      "sha256": "39e1691d7465ef742fabc2e0ea4bbd24f12c896b8c99c3d77902483babee7228"
+    },
+    {
+      "task_id": "ODE062",
+      "split": "val",
+      "path": "datasets/ODE062/val.npz",
+      "sha256": "e4bc9f215d502be6d0f9c91262524c9cbc721468d263a410f03c469e666c4bb4"
+    },
+    {
+      "task_id": "ODE062",
+      "split": "test",
+      "path": "datasets/ODE062/test.npz",
+      "sha256": "3240ef923c70c113a58c421ba7d6074d9811b3676241f692f247e63ac1681089"
+    }
+  ]
+}
