@@ -1,6 +1,6 @@
 # LLM-GraphSR
 
-Reproduce the Fair19 equation-discovery experiments with the frozen v6 numerical
+Reproduce the equation-discovery experiments with the numerical
 search and its actual runtime: bounded LM5 probes for roots with at least two
 internal parameters, original static probes for zero/one-parameter roots,
 expression normalization, and ordered mechanism-history feedback. No scientific
