@@ -1,28 +1,25 @@
 # LLM-GraphSR
-## Contents
+
+LLM-GraphSR is a symbolic regression framework for discovering partial differential equations (PDEs) and ordinary differential equations (ODEs) from observations. It combines graph-based numerical equation search with LLM-guided expansion of mathematical operators.
+
+## Project Structure
 
 ```text
-llm_graphsr/       numerical search, original discovery runtime, HTTP client
-configs/          Fair19 Train/Val declarations, paper budgets, API profiles
-datasets/         19 tasks x train.npz / val.npz / test.npz (57 original files)
-evaluation/       sealed equations and Test declarations; evaluation only
-scripts/          run.py, evaluate.py, collect_results.py, verify_data.py
-tests/            offline unit and integration checks (no API)
+llm_graphsr/       Equation discovery implementation
+configs/          Benchmark and experiment configurations
+datasets/         Training, validation, and test datasets
+evaluation/       Reference equations and evaluation settings
+scripts/          Experiment, evaluation, and result collection scripts
+tests/            Offline tests
 ```
 
-The task IDs are `T01 T02 T03 T04 T05 T2D T3D TSC1 TSC2 ODE007 ODE037
-ODE062 OG-PDE1 OG-PDE2 OG-PDE3 OG-PDE4 OG-ODE1 OG-ODE2 OG-ODE3`.
-`ODE053` is excluded. OG-PDE2 uses the paper's positive v3 observations.
-Field names and all observation values are preserved. Each NPZ stores separate
-field arrays and coordinate vectors; PDE time is the last axis. See the printed
-shapes from `verify_data.py` and the declarations in `configs/benchmarks.json`.
+The repository includes 19 benchmarks (13 PDEs and 6 ODEs), each with independent training, validation, and test data.
 
-## Install
+## Installation
 
-Use Python 3.12 or newer; this release is validated with Python 3.12. Run all
-commands from the extracted project root.
+Python 3.12 is recommended. Run the following commands from the `LLM-GraphSR` directory.
 
-Windows PowerShell:
+### Windows PowerShell
 
 ```powershell
 py -3.12 -m venv .venv
@@ -32,7 +29,7 @@ python -m pip install "setuptools>=68" wheel
 python -m pip install --no-deps --no-build-isolation -e .
 ```
 
-Linux/macOS:
+### Linux/macOS
 
 ```bash
 python3.12 -m venv .venv
@@ -42,149 +39,153 @@ python -m pip install "setuptools>=68" wheel
 python -m pip install --no-deps --no-build-isolation -e .
 ```
 
-NumPy/SciPy/SymPy/NetworkX/Requests versions are pinned. Optional transitive
-dependency pins from the validated environment are in `requirements-lock.txt`.
+Dependency versions are specified in `requirements.txt`. Additional environment information is available in `requirements-lock.txt`.
 
-## Offline verification and quick run
+## Quick Start
 
-These commands do not require a key or make an LLM request:
+Verify the datasets and run the offline tests:
 
 ```bash
 python -B scripts/verify_data.py
 python -B -m unittest discover -s tests -v
+```
+
+Run a lightweight example without an LLM:
+
+```bash
 python -B scripts/run.py --task ODE007 --setting wo_llm --smoke --workers 1 --output-dir outputs/smoke
 ```
 
-The smoke run uses one round and smaller fit budgets, is explicitly marked
-`smoke=true`, and is **not** a paper experiment. It uses the bundled frozen data,
-the same LM5/Frontend runtime, and a separate Test-evaluation process.
+This example uses a reduced search budget to verify the installation and execution pipeline. It is not intended to reproduce the full-budget experimental results.
 
-## API configuration
+## API Configuration
 
-Use environment variables or copy `.env.example` to a local `.env` and replace
-its placeholders. The real `.env` is ignored by Git. Keys are never stored in
-request payload files or result configuration.
+Set your API key and model using environment variables, or copy `.env.example` to `.env` and update the configuration.
 
-PowerShell:
+### Windows PowerShell
 
 ```powershell
 $env:OPENAI_API_KEY = "YOUR_KEY"
 $env:OPENAI_BASE_URL = "https://api.openai.com/v1"
-$env:OPENAI_MODEL = "YOUR_AVAILABLE_MODEL"
-python -B scripts/run.py --task T01 --setting d1v1 --model $env:OPENAI_MODEL
+$env:OPENAI_MODEL = "YOUR_MODEL"
 ```
 
-Bash:
+### Linux/macOS
 
 ```bash
 export OPENAI_API_KEY="YOUR_KEY"
 export OPENAI_BASE_URL="https://api.openai.com/v1"
-export OPENAI_MODEL="YOUR_AVAILABLE_MODEL"
-python -B scripts/run.py --task T01 --setting d1v1 --model "$OPENAI_MODEL"
+export OPENAI_MODEL="YOUR_MODEL"
 ```
 
-An OpenAI-compatible service can be selected with
-`--base-url https://YOUR_HOST/v1`. Its model names are chosen by that service.
-`LLM_GRAPHSR_API_KEY`, `LLM_GRAPHSR_BASE_URL`, and `LLM_GRAPHSR_MODEL` are
-alternative environment names and take precedence over their `OPENAI_*` counterparts.
-No model-list or authentication request is made automatically.
+Replace `YOUR_MODEL` with a model ID available to your account.
 
-Parameter profiles:
+The implementation supports the OpenAI Chat Completions API and compatible endpoints. Custom endpoints can be specified through `--base-url`.
 
-| `--api-profile` | Output-budget parameter | Temperature |
-|---|---|---|
-| `paper` | `max_tokens` | paper value 0.6 |
-| `openai` | `max_completion_tokens` | 0.6 |
-| `reasoning` | `max_completion_tokens` | omitted |
-| `auto` | conservative model-name/endpoint selection | recorded explicitly |
+Different models may require different API parameters. The default `auto` profile selects a parameter configuration based on the model and endpoint. Explicit profiles and additional model-specific settings can be configured using `--api-profile` and `--model-config`, respectively. See `configs/models.example.json`.
 
-On the official endpoint, `auto` conservatively selects the reasoning profile
-for `o1/o3/o4` and `gpt-5` or later numbered families, otherwise the OpenAI profile.
-On custom endpoints it selects the paper profile; override individual models
-when that service requires different parameters.
-This is not a guarantee that every future model supports a profile. Use an
-explicit profile or `--model-config YOUR_MODELS.json` for model-specific choices;
-the JSON map format is shown in `configs/models.example.json`. It can override
-`token_parameter`, `send_temperature`, `json_mode`, and limited `extra_body`
-fields. Unsupported-parameter errors are recorded rather than silently changing
-the experiment. The requested temperature and the effective payload/profile
-are both retained. Omitting temperature for a model is a documented protocol
-deviation, not an assertion that its sampling is identical to temperature 0.6.
+API keys should never be committed to the repository.
 
-The client uses Chat Completions, a 60-second hard wall-clock deadline, at most
-three retries with 2/4/8-second backoff, and durable per-attempt accounting.
-Authentication/non-transient HTTP failures are not blindly retried. Reasoning
-tokens are a completion-token subitem and are not added twice. Missing usage is
-marked as a lower bound, never fabricated.
+## Running Experiments
 
-## Paper experiments
+Three experimental settings are supported:
 
-Default budgets come from `configs/paper.json`: seed 4204, bootstrap + R0 and
-10 search rounds, per-field/per-round fits 50/100/40, at most 8 terms, frontier
-10, and Top-5 Train refits with max_nfev 200 followed by frozen Val selection.
-Clean preprocessing uses `noise_sigma=0.0`, quintic spline derivatives and the
-original spatial windows. `wo_llm` omits LLM initialization/updates but retains
-the same full numerical search and LM5 probes. D0V1/D1V1 differ by whether the
-original Fair19 domain context is supplied. LM5's Latinized Halton seed remains
-the frozen value 42 even when the search seed is changed; no provider seed is
-sent unless explicitly configured.
+| Setting  | Description                        |
+| -------- | ---------------------------------- |
+| `wo_llm` | GraphSR without LLM guidance       |
+| `d0v1`   | LLM-GraphSR without domain context |
+| `d1v1`   | LLM-GraphSR with domain context    |
+
+### Single Benchmark
 
 ```bash
-# One task, full paper budget
-python -B scripts/run.py --task T01 --setting d1v1 --model YOUR_MODEL --seed 4204 --output-dir outputs/single
+python -B scripts/run.py --task T01 --setting d1v1 --model YOUR_MODEL
+```
 
-# All 19 tasks, three independent processes and one numerical thread per process
+### All 19 Benchmarks
+
+```bash
 python -B scripts/run.py --tasks all --setting d1v1 --model YOUR_MODEL --output-dir outputs/d1v1
+```
 
-# IG-12 or OG-7; the same original data and runtime
-python -B scripts/run.py --tasks ig12 --setting d0v1 --model YOUR_MODEL --output-dir outputs/d0v1_ig
-python -B scripts/run.py --tasks og7 --setting d1v1 --model YOUR_MODEL --output-dir outputs/d1v1_og
+### Benchmark Subsets
 
-# Full offline GraphSR baseline (can take substantial CPU time)
+```bash
+python -B scripts/run.py --tasks ig12 --setting d1v1 --model YOUR_MODEL --output-dir outputs/ig12
+
+python -B scripts/run.py --tasks og7 --setting d1v1 --model YOUR_MODEL --output-dir outputs/og7
+```
+
+### GraphSR Without LLM Guidance
+
+```bash
 python -B scripts/run.py --tasks all --setting wo_llm --output-dir outputs/graphsr
+```
 
-# Multiple models in one queue, without reusing another model's responses
+### Comparing Multiple LLMs
+
+```bash
 python -B scripts/run.py --tasks all --setting d1v1 --models MODEL_A MODEL_B --output-dir outputs/models
 ```
 
-Replace model placeholders with available model IDs. The examples are actual
-CLI forms; `python scripts/run.py --help` lists supported options. At most one
-T3D search runs at once. `--workers 1` or `--workers 2` reduces concurrency.
+Models are evaluated independently using the same numerical search protocol. Replace the model placeholders with available model IDs.
 
-Outputs are created under
-`OUTPUT/SETTING/MODEL-SLUG/SEED/TASK/`. Each run saves its identity, effective
-configuration, final equations/parameters, usage, elapsed time and status;
-rounds, checkpoint, probe records and HTTP attempts are written at runtime only.
-`errors.jsonl` records failed jobs while other jobs continue.
+### Experiment Configuration
 
-Repeat exactly the same command to resume. Completed, hash-verified searches and
-evaluations are skipped. Changed configuration/data/code requires a new output
-directory. OS locks prevent simultaneous processes from owning the same run.
-An interrupted HTTP request with no recoverable response is blocked rather than
-silently resent; inspect the ledger and use a new output directory if a new
-request is deliberately authorized. A Test claim without a completed evaluation
-is likewise not automatically repeated.
+The default experimental configuration is specified in `configs/paper.json`, including the search rounds, fitting budgets, and random seed.
 
-## Evaluation
+Use `--seed` to specify a search seed, `--workers` to control the number of parallel workers, and `--output-dir` to select the output directory.
 
-After each experiment, the discovered equations are evaluated on independent test data. The evaluation reports:
+For all supported arguments:
+
+```bash
+python scripts/run.py --help
+```
+
+Completed experiments are preserved when resuming the same configuration. Use a new output directory when changing the experiment protocol.
+
+## Evaluation and Results
+
+By default, the discovered equations are evaluated after each completed search. The reported metrics include:
 
 * Jaccard similarity
 * Symbolic Recall (SR)
 * Exact Recovery
-* Test NRMSE
+* Independent Test NRMSE
 * LLM calls and token usage
 * Runtime
 
-Results are automatically collected into `per_task_results.csv`, `group_summary.csv`, and `summary.json`, with separate summaries for different models, experimental settings, and benchmark groups.
-
 Structural evaluation uses symbolic normalization and mechanism matching. Results with and without the additional algebraic equivalence criterion for OG-PDE2 are reported separately.
 
-Test NRMSE measures the error of the predicted differential equation relative to the root mean square of the target derivatives. Test data and reference equations are used exclusively for evaluation.
+Test NRMSE measures the prediction error of the differential equation relative to the root mean square of the target derivatives. Invalid test evaluations are reported as missing values rather than zero.
+
+Test data and reference equations are not used during equation discovery.
+
+To run equation discovery without immediate evaluation:
+
+```bash
+python -B scripts/run.py --tasks all --setting d1v1 --model YOUR_MODEL --no-evaluate --output-dir outputs/experiment
+```
+
+To perform evaluation and collect results separately:
+
+```bash
+python -B scripts/evaluate.py --results-dir outputs/experiment
+python -B scripts/collect_results.py --results-dir outputs/experiment
+```
+
+Results are saved in:
+
+| File                   | Description                   |
+| ---------------------- | ----------------------------- |
+| `per_task_results.csv` | Individual benchmark results  |
+| `group_summary.csv`    | Aggregated benchmark results  |
+| `summary.json`         | Structured experiment summary |
+
+Results are grouped by model, experimental setting, random seed, and benchmark subset. The results of reduced-budget smoke tests are reported separately from full experiments.
 
 ## Reproducibility
 
-This repository provides the complete equation-discovery implementation, benchmark data, experimental configurations, and evaluation scripts. Historical experiment logs and LLM responses are not included.
+This repository provides the equation-discovery implementation, benchmark datasets, experimental configurations, and evaluation scripts.
 
 Offline tests do not require an API key. LLM-assisted experiments may produce different results across runs due to model nondeterminism.
-
