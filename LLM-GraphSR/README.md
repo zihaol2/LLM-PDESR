@@ -184,6 +184,34 @@ Results are saved in:
 
 Results are grouped by model, experimental setting, random seed, and benchmark subset. The results of reduced-budget smoke tests are reported separately from full experiments.
 
+## Scientific Understanding
+
+Scientific interpretation is performed independently after equation
+discovery. The decoder identifies candidate equation families,
+variable roles, physical mechanisms, and potential deviations from
+canonical equations.
+
+To interpret discovered equations without domain context:
+
+```bash
+python scripts/interpret.py --results-dir outputs/d1v1 --model YOUR_MODEL --output-dir outputs/interpretations
+```
+
+Optional domain context can be supplied using `--domain-background`
+or `--domain-file`. If coordinate information is unavailable,
+use `--coordinates x` for a 1D PDE, or `--coordinates` alone
+for an ODE.
+
+The interpretation results are saved in `interpretation.json`,
+including the inferred equation families, variable and term roles,
+physical plausibility assessment, and API usage.
+
+This stage does not modify discovered equations or rerun numerical
+search. For all available arguments:
+
+```bash
+python scripts/interpret.py --help
+```
 ## Reproducibility
 
 This repository provides the equation-discovery implementation, benchmark datasets, experimental configurations, and evaluation scripts.
