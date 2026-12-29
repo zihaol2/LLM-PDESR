@@ -1,0 +1,11 @@
+{
+  "YOUR_REASONING_MODEL": {
+    "profile": "reasoning"
+  },
+  "YOUR_COMPATIBLE_MODEL": {
+    "profile": "paper",
+    "token_parameter": "max_tokens",
+    "send_temperature": true,
+    "json_mode": true
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "cases": [
+    {
+      "id": "OG-PDE1",
+      "fields": [
+        "u"
+      ],
+      "coordinates": [
+        "x",
+        "y"
+      ],
+      "reference": {
+        "u": "0.15*((1+PD(u,(0,1))**2)*PD(u,(2,0))-2*PD(u,(1,0))*PD(u,(0,1))*PD(u,(1,1))+(1+PD(u,(1,0))**2)*PD(u,(0,2)))/(1+PD(u,(1,0))**2+PD(u,(0,1))**2)"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/OG-PDE1/test.npz",
+      "test_sha256": "5c85c4624011893bd79b3d001fadb0c7f8037c631efe4a9cca5764beb7ada3ee"
+    },
+    {
+      "id": "OG-PDE2",
+      "fields": [
+        "u"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "reference": {
+        "u": "0.05*PD(u,(2,))+0.1*Exp(u/(1+0.3*u))"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/OG-PDE2/test.npz",
+      "test_sha256": "688306266b66d754bd2fac1887d6dab6eeeb27fad3e8d86a6ebc4083e51fbe3e"
+    },
+    {
+      "id": "OG-PDE3",
+      "fields": [
+        "u",
+        "v"
+      ],
+      "coordinates": [
+        "x",
+        "y"
+      ],
+      "reference": {
+        "u": "0.04*Lap(u)-0.15*(PD(u*PD(v,(1,0))/(0.5+v)**2,(1,0))+PD(u*PD(v,(0,1))/(0.5+v)**2,(0,1)))+0.2*u*(1-u)",
+        "v": "0.12*Lap(v)+0.4*u-0.3*v"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/OG-PDE3/test.npz",
+      "test_sha256": "dcda980bb392c36e03629aad6c0c4db632172a7bec3f70f1e7850a3d8f22d866"
+    },
+    {
+      "id": "OG-PDE4",
+      "fields": [
+        "u"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "reference": {
+        "u": "0.04*PD(u,(2,))-0.4*PD(u**2/(u**2+0.6*(1-u)**2),(1,))"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/OG-PDE4/test.npz",
+      "test_sha256": "ce4bc7b3169ad0aff6895b3d4e904bc191aed2d959be6dc87cc34e12eddf9c51"
+    },
+    {
+      "id": "OG-ODE1",
+      "fields": [
+        "x0",
+        "x1"
+      ],
+      "coordinates": [],
+      "reference": {
+        "x0": "x1",
+        "x1": "-0.3*x1-1.44*x0*Exp(-Abs(x0))"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/OG-ODE1/test.npz",
+      "test_sha256": "c80c7e79d384119a695f4bd7d0320f1c0a5de011f9c8b63baa114746d7c348f3"
+    },
+    {
+      "id": "OG-ODE2",
+      "fields": [
+        "x0",
+        "x1"
+      ],
+      "coordinates": [],
+      "reference": {
+        "x0": "-1.25-0.5*x0+7*x1-2*x0*x1",
+        "x1": "(x0/(Exp(x0)-1))*(1-x1)-Exp(0.556*x0)*x1"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/OG-ODE2/test.npz",
+      "test_sha256": "1d839f5217cd4b9d9bd8595484992fed15b211fe883133587fd606fb239eaef3"
+    },
+    {
+      "id": "OG-ODE3",
+      "fields": [
+        "x0",
+        "x1"
+      ],
+      "coordinates": [],
+      "reference": {
+        "x0": "x1",
+        "x1": "1.67-0.64*x1*Abs(x1)-Sin(x0)"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/OG-ODE3/test.npz",
+      "test_sha256": "d2cac48921c4753a4c46e9a7b31207e3ab8842c3b8ab9bf8f58cc23712dd0668"
+    },
+    {
+      "id": "T01",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "reference": {
+        "u0": "0.1*PD(u0,(2,))-0.5*PD(u0*(1-u0)*Cos(x),(1,))+u0*(1-u0)"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/T01/test.npz",
+      "test_sha256": "cfac5f053f3d3ef122fb017b768f55204b60bbf235b07fd2c607c665c4893d05"
+    },
+    {
+      "id": "T02",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "reference": {
+        "u0": "0.1*PD(u0,(2,))-u0/(0.5+u0)+Exp(-x**2)"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/T02/test.npz",
+      "test_sha256": "5c7227e7c9bc7bf44f05a1aeda45e7560fa727fc8930f33fe882e3edf206bd4b"
+    },
+    {
+      "id": "T03",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "reference": {
+        "u0": "1.5*Exp(-0.1*x**2)*u0-2*PD(u0,(2,))-PD(u0,(4,))-u0**3+u0**5"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/T03/test.npz",
+      "test_sha256": "d583064afd11270debfb81fc018774ff222cb2ea25b2c21ccd728c2aa73afcf2"
+    },
+    {
+      "id": "T04",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "reference": {
+        "u0": "-PD(u0*(1-u0)*(1-0.5*Tanh(x)),(1,))+0.05*PD(PD(u0,(1,))/u0,(1,))"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/T04/test.npz",
+      "test_sha256": "be97ee1090d0436e5bbe5e4545963298813ca1c1b21c44ec848c5a14b1d82d7b"
+    },
+    {
+      "id": "T05",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "reference": {
+        "u0": "0.05*PD(u0,(2,))+u0*(1-u0)-0.5*u0*u1",
+        "u1": "0.01*PD(u1,(2,))-0.2*PD(u1*PD(u0,(1,)),(1,))+0.8*u0*u1-0.8*u1"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/T05/test.npz",
+      "test_sha256": "906f433ce10e967e259a1f6cf86ada52ebcf563eb7c30e604c85f3d88958d6c2"
+    },
+    {
+      "id": "T2D",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x",
+        "y"
+      ],
+      "reference": {
+        "u0": "0.05*Lap(u0)-0.6*PD(u0,(1,0))+0.4*PD(u0,(0,1))+0.8*u0*(1-u0)"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/T2D/test.npz",
+      "test_sha256": "84ab883957ee599929f417d43b41dd583f16c648746cdd0a75b9fe63077bbad3"
+    },
+    {
+      "id": "T3D",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x",
+        "y",
+        "z"
+      ],
+      "reference": {
+        "u0": "0.1*Lap(u0)+0.05*Lap(u0**2)-0.2*u0"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/T3D/test.npz",
+      "test_sha256": "4a917741360e04eeff01c1fd0f0fbb116f2e334e6091d4a211752c5498b33e56"
+    },
+    {
+      "id": "TSC1",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "reference": {
+        "u0": "-0.6*PD(u0,(1,))-0.4*PD(u1,(1,))+0.4*PD(Abs(u0-u1),(1,))",
+        "u1": "PD(u1,(1,))"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/TSC1/test.npz",
+      "test_sha256": "ba19047aaf60b9f35ac47b88c72043823cab53910508fd2c9dea9472b4516a01"
+    },
+    {
+      "id": "TSC2",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "reference": {
+        "u0": "0.02*PD(u0,(2,))-0.4*PD(u0,(1,))-0.3*u0",
+        "u1": "0.02*PD(u1,(2,))-0.4*PD(u1,(1,))+0.3*u0"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/TSC2/test.npz",
+      "test_sha256": "5a878db0bf7f18e4948d3d5543526fe5f57166a9b65b6fa5e98c78891fa12c82"
+    },
+    {
+      "id": "ODE007",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [],
+      "reference": {
+        "u0": "0.032*u0*Log(2.29*u0)"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/ODE007/test.npz",
+      "test_sha256": "d94dd218316231eb14890fc4cd348ac243e9c0c618658acef56b22c978d90174"
+    },
+    {
+      "id": "ODE037",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [],
+      "reference": {
+        "u0": "u1",
+        "u1": "-u0+0.43*(1-u0**2)*u1"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/ODE037/test.npz",
+      "test_sha256": "88226638b711a94c1061419c2c07d2370e2263ce6f499f3ca257f6cd5a935661"
+    },
+    {
+      "id": "ODE062",
+      "fields": [
+        "u0",
+        "u1",
+        "u2",
+        "u3"
+      ],
+      "coordinates": [],
+      "reference": {
+        "u0": "-u0+1/(1+Exp(-1.4+0.4*u1+0.89*u2))",
+        "u1": "u0-u1",
+        "u2": "-u2+1/(1+Exp(-1.4+0.89*u0+0.4*u3))",
+        "u3": "u2-u3"
+      },
+      "noise_sigma": 0.0,
+      "test_npz": "datasets/ODE062/test.npz",
+      "test_sha256": "3240ef923c70c113a58c421ba7d6074d9811b3676241f692f247e63ac1681089"
+    }
+  ]
+}

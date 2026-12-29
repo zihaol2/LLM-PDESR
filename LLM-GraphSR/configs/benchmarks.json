@@ -1,0 +1,390 @@
+{
+  "cases": [
+    {
+      "id": "OG-PDE1",
+      "task_type": "PDE",
+      "slice": "OG",
+      "fields": [
+        "u"
+      ],
+      "coordinates": [
+        "x",
+        "y"
+      ],
+      "spatial_dimension": 2,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "A 2D geometric interface evolution and surface smoothing process.",
+      "domain_context_sha256": "0e6949e0fcfc75860a2c70c781d28f7a4fac0f27f526e28545e13cd839195299",
+      "train_npz": "datasets/OG-PDE1/train.npz",
+      "train_sha256": "4f847e0bc23fff0e3f80a4feef1d888e4407cc14a65e03f674dd754670818371",
+      "val_npz": "datasets/OG-PDE1/val.npz",
+      "val_sha256": "bdaf1c46baf3e5b98417be870311bcb78fc617f55f3e487128ce93c49a55c387"
+    },
+    {
+      "id": "OG-PDE2",
+      "task_type": "PDE",
+      "slice": "OG",
+      "fields": [
+        "u"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "spatial_dimension": 1,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "A one-dimensional exothermic chemical reaction-diffusion process in combustion and thermal ignition dynamics.",
+      "domain_context_sha256": "a5680316a7035b8d54621a4562e110606d29123f91a68afc2bb67ef6a28bbeea",
+      "train_npz": "datasets/OG-PDE2/train.npz",
+      "train_sha256": "f85c0aac86fcad1c5f1a9aea134ffa8d842887976cb4a1c0b961b6cc42c59f54",
+      "val_npz": "datasets/OG-PDE2/val.npz",
+      "val_sha256": "2015138a4857eb158d22ca535baaaf57a78d337daa6ed08dd36046a4671baf75"
+    },
+    {
+      "id": "OG-PDE3",
+      "task_type": "PDE",
+      "slice": "OG",
+      "fields": [
+        "u",
+        "v"
+      ],
+      "coordinates": [
+        "x",
+        "y"
+      ],
+      "spatial_dimension": 2,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "A 2D biological chemotaxis reaction-diffusion system coupling cell population density with a chemical signal field.",
+      "domain_context_sha256": "9bfc9a866bcf1dad8f39484aa0c4fc2eaa018c6c13944bd76b89c41412711db8",
+      "train_npz": "datasets/OG-PDE3/train.npz",
+      "train_sha256": "2744b791669c533224c9198f6c463dbe88c8c8496cca07418e636483a4d8eca4",
+      "val_npz": "datasets/OG-PDE3/val.npz",
+      "val_sha256": "29fcde5b99e102bdd05e2d5ffa8ff2b4e737149fa46e64965bfc46fa69a343d2"
+    },
+    {
+      "id": "OG-PDE4",
+      "task_type": "PDE",
+      "slice": "OG",
+      "fields": [
+        "u"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "spatial_dimension": 1,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "A 1D immiscible two-phase fluid displacement process in porous media with capillary diffusion.",
+      "domain_context_sha256": "de1f6c053c997fd74f93c3dd66cf0b2d7d747e0b3fa69920b8fd5a2fb02ee26f",
+      "train_npz": "datasets/OG-PDE4/train.npz",
+      "train_sha256": "ccecf1096b2ffa7f86e2eec8b8bd4849b0f8324974a4d37cc7d92025742b868c",
+      "val_npz": "datasets/OG-PDE4/val.npz",
+      "val_sha256": "4d12d578ccfec95eab76ef526fb2c17975b3b6bad27e645fa9b988958d13f418"
+    },
+    {
+      "id": "OG-ODE1",
+      "task_type": "ODE",
+      "slice": "OG",
+      "fields": [
+        "x0",
+        "x1"
+      ],
+      "coordinates": [],
+      "spatial_dimension": 0,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "A damped nonlinear mechanical oscillator with viscous damping and a short-range nonlinear restoring force.",
+      "domain_context_sha256": "ddd4b1e4545723f30167496cda609f59dc6523ab78f7739a053c3e6dd57cb9e5",
+      "train_npz": "datasets/OG-ODE1/train.npz",
+      "train_sha256": "30a14f13536ef264b7e3486e610442dab32a66c3e72cd4617b1854699e85a048",
+      "val_npz": "datasets/OG-ODE1/val.npz",
+      "val_sha256": "149c29176657a61d9b65e16b356ec114e410652a303e209816928604703307fa"
+    },
+    {
+      "id": "OG-ODE2",
+      "task_type": "ODE",
+      "slice": "OG",
+      "fields": [
+        "x0",
+        "x1"
+      ],
+      "coordinates": [],
+      "spatial_dimension": 0,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "A simplified neuronal membrane ion-channel gating dynamics system driven by membrane potential.",
+      "domain_context_sha256": "8dc0ce73826a00388f91b24c9421127eb4bef18f9c3802415d888679006ec128",
+      "train_npz": "datasets/OG-ODE2/train.npz",
+      "train_sha256": "5171ca5e4a3512b839232cf1b49d6012a25c9ba7a8e29d6764dc2ce60576beac",
+      "val_npz": "datasets/OG-ODE2/val.npz",
+      "val_sha256": "ff59da7b32e34e64b77b5bb4e3a1dced94267a5546b68615eb97ae35c79e78c0"
+    },
+    {
+      "id": "OG-ODE3",
+      "task_type": "ODE",
+      "slice": "OG",
+      "fields": [
+        "x0",
+        "x1"
+      ],
+      "coordinates": [],
+      "spatial_dimension": 0,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "A constantly driven nonlinear pendulum subject to gravitational restoring torque and nonlinear fluid drag damping.",
+      "domain_context_sha256": "614fb37d36ef4690e70f12a4c00fcbfdd34d1274a688b1d2dcfb25e914d2d07c",
+      "train_npz": "datasets/OG-ODE3/train.npz",
+      "train_sha256": "3f70e9eae864fd3a82fbd8229fab37cbf69bb9186d453ff490044fe0ce81eb01",
+      "val_npz": "datasets/OG-ODE3/val.npz",
+      "val_sha256": "185afed715e0eefdcbfecaa22cf75378dc01804355bf3049979c1629102b2e05"
+    },
+    {
+      "id": "T01",
+      "task_type": "PDE",
+      "slice": "IG",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "spatial_dimension": 1,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "Domain background: 1D spatial ecology and population dynamics. State variables are anonymous: u0(x, t) over spatial coordinate x and time t.",
+      "domain_context_sha256": "a0e43c040aa2b4006d738e4350f49f7abf90a12c8c7a0aaccc6506c61c17e253",
+      "train_npz": "datasets/T01/train.npz",
+      "train_sha256": "b2034d51a7860bd50fc3a872693a99aa54e5e9d4d8dffc0a6fb41d15432ab356",
+      "val_npz": "datasets/T01/val.npz",
+      "val_sha256": "5be710c59e5261fc5a64c42b9a76ce31aaefa447c27e52c238ae884bd2e9ba43"
+    },
+    {
+      "id": "T02",
+      "task_type": "PDE",
+      "slice": "IG",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "spatial_dimension": 1,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "Domain background: 1D biochemical reaction-transport experiment in a continuous channel. State variables are anonymous: u0(x, t) over spatial coordinate x and time t.",
+      "domain_context_sha256": "0fc8a55c3ba118616bbe82d3feeee4d104a8c857ca499e4b8fe289fa2e3881a3",
+      "train_npz": "datasets/T02/train.npz",
+      "train_sha256": "0d92612c376d5967d2eff54a422f063be8f791a7253312ac28bf037f516866d0",
+      "val_npz": "datasets/T02/val.npz",
+      "val_sha256": "eea2282c0c3f031ec028e752b655881eb1ea50ce2dc7696a7a70658ec87581c3"
+    },
+    {
+      "id": "T03",
+      "task_type": "PDE",
+      "slice": "IG",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "spatial_dimension": 1,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "Domain background: 1D condensed-matter and nonlinear wave pattern formation. State variables are anonymous: u0(x, t) over spatial coordinate x and time t.",
+      "domain_context_sha256": "b4e8bc5462577692dd6c8d128cbae4ca5e2f8ffa901f1cfd2620a49ad4ac3208",
+      "train_npz": "datasets/T03/train.npz",
+      "train_sha256": "85aecdb333105873a17370229baaeaa8201fa56f873f553e73c4e9a3e10f0742",
+      "val_npz": "datasets/T03/val.npz",
+      "val_sha256": "cbe8d62a34881db7f4339fa488ad8d506b15c4d04e8e689ad3436f5ad41926ca"
+    },
+    {
+      "id": "T04",
+      "task_type": "PDE",
+      "slice": "IG",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "spatial_dimension": 1,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "Domain background: 1D continuum transport and traffic or crowd flow along a corridor. State variables are anonymous: u0(x, t) over spatial coordinate x and time t.",
+      "domain_context_sha256": "00087b85f72bc8736e9df8381ddb8c0b367f9fb18d69eb92c02d3376efbf5fe2",
+      "train_npz": "datasets/T04/train.npz",
+      "train_sha256": "ed8b27182e602561d0a39eec752c72f1c7041e656336b142e8781ad68061400e",
+      "val_npz": "datasets/T04/val.npz",
+      "val_sha256": "e332e28870efa5a7628312a13a7ab26757ff18bddd117ec283534c77311c0829"
+    },
+    {
+      "id": "T05",
+      "task_type": "PDE",
+      "slice": "IG",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "spatial_dimension": 1,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "Domain background: 1D spatial ecology of two interacting biological populations. State variables are anonymous: u0(x, t) and u1(x, t) over spatial coordinate x and time t.",
+      "domain_context_sha256": "1cca2262f1e76608965060d95ccda90a9ed1e78b8ca069f86c49208f74ccefe2",
+      "train_npz": "datasets/T05/train.npz",
+      "train_sha256": "fa8059f89858a4796ed1c76f54f3ac03fe1222c92150c0e94a872fad6d0eb9b6",
+      "val_npz": "datasets/T05/val.npz",
+      "val_sha256": "f590f4ff79e6cbcf133d866f065942fb6c92f1846a771cad9f69e786998b8fa6"
+    },
+    {
+      "id": "T2D",
+      "task_type": "PDE",
+      "slice": "IG",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x",
+        "y"
+      ],
+      "spatial_dimension": 2,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "Domain background: 2D environmental transport and aquatic ecological modeling. State variables are anonymous: u0(x, y, t) over planar coordinates (x, y) and time t.",
+      "domain_context_sha256": "1ecb6181cd577670e1da3f1ff449e7c26bd18b1ef58e3603a37414d56d0b6dfe",
+      "train_npz": "datasets/T2D/train.npz",
+      "train_sha256": "b563cb3784bbabd89c5ced0286101414a6b81a07ef5c82df56e89cd53ffcf49d",
+      "val_npz": "datasets/T2D/val.npz",
+      "val_sha256": "7269c2181f6ca49795e5fdc4fe2afa478dd12189afd62962ee50184e5a225156"
+    },
+    {
+      "id": "T3D",
+      "task_type": "PDE",
+      "slice": "IG",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [
+        "x",
+        "y",
+        "z"
+      ],
+      "spatial_dimension": 3,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "Domain background: 3D porous-media and volumetric physical transport. State variables are anonymous: u0(x, y, z, t) over 3D spatial coordinates (x, y, z) and time t.",
+      "domain_context_sha256": "a9d140ffd55e98e3d23ffd61eb79d1c64e289004a458fa7d9e32c68b49c81bcf",
+      "train_npz": "datasets/T3D/train.npz",
+      "train_sha256": "61151adbfc12c9004a366742bce0a1d45960f52bc0a1c0d22ee7181aa423383e",
+      "val_npz": "datasets/T3D/val.npz",
+      "val_sha256": "ee1aabac7459690f40d16d62c1fcd14313eb4c321352a7b595448de7dadbbefd"
+    },
+    {
+      "id": "TSC1",
+      "task_type": "PDE",
+      "slice": "IG",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "spatial_dimension": 1,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "Domain background: 1D continuous supply-chain and production-line operations. State variables are anonymous: u0(x, t) and u1(x, t) over line coordinate x and time t.",
+      "domain_context_sha256": "a7165edff5b1cb8074da86a9b9aebb004bd171026ad6ef8b6deaf03cb6391c04",
+      "train_npz": "datasets/TSC1/train.npz",
+      "train_sha256": "5a9fc069f828b5cfcd6ac6f898c584f84bab911da8eb5be6c0a2d7bc765140b7",
+      "val_npz": "datasets/TSC1/val.npz",
+      "val_sha256": "0e5cc702489da5302eff3ab15549a48ba2a8678ae0c56a3e6aea895fc8feddd5"
+    },
+    {
+      "id": "TSC2",
+      "task_type": "PDE",
+      "slice": "IG",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [
+        "x"
+      ],
+      "spatial_dimension": 1,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "Domain background: 1D closed-loop circular manufacturing and logistics network. State variables are anonymous: u0(x, t) and u1(x, t) over periodic coordinate x and time t.",
+      "domain_context_sha256": "1ccf6c68f341fcbed138f8cc4f7179dac23815f65dfb37edca467f123eb38f14",
+      "train_npz": "datasets/TSC2/train.npz",
+      "train_sha256": "deb03196867dd65dbc55cdaa007d00e1e83b55365273de837bb0b35244ce254b",
+      "val_npz": "datasets/TSC2/val.npz",
+      "val_sha256": "3d749b10790671653e668085cc0fe45c1392c5138810fe092f0f214a9ffc5a61"
+    },
+    {
+      "id": "ODE007",
+      "task_type": "ODE",
+      "slice": "IG",
+      "fields": [
+        "u0"
+      ],
+      "coordinates": [],
+      "spatial_dimension": 0,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "Domain background: 1D biological growth and oncology modeling. State variable is anonymous: u0(t) over time t.",
+      "domain_context_sha256": "d9701cb5ae8449eab5cff5c8749752c3586fc32b5a3d1cb9d1305254f0dfa294",
+      "train_npz": "datasets/ODE007/train.npz",
+      "train_sha256": "0e408702e602d5429bc40b63293d6c1fdba9a9f01b46a70e0600556103d7339e",
+      "val_npz": "datasets/ODE007/val.npz",
+      "val_sha256": "b28d5a3d7678965d7d9939d69a9875ea851591f9aaea4048ed5cd35b31b19a00"
+    },
+    {
+      "id": "ODE037",
+      "task_type": "ODE",
+      "slice": "IG",
+      "fields": [
+        "u0",
+        "u1"
+      ],
+      "coordinates": [],
+      "spatial_dimension": 0,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "Domain background: 2D classical mechanics and nonlinear electrical circuits. State variables are anonymous: u0(t) and u1(t) over time t.",
+      "domain_context_sha256": "14a08f0b7255a77d5941627dd38357d993a0d11cefbd3ffaf75f212eecc5a1e1",
+      "train_npz": "datasets/ODE037/train.npz",
+      "train_sha256": "20f2c2ba8a2ad06515dde36a619fd6912e489f7b15c29d8b855026ab59863524",
+      "val_npz": "datasets/ODE037/val.npz",
+      "val_sha256": "a6bf294e60e741aae5fc3e5344fe7b613bf133c4b395c847695fb8d9bae35a02"
+    },
+    {
+      "id": "ODE062",
+      "task_type": "ODE",
+      "slice": "IG",
+      "fields": [
+        "u0",
+        "u1",
+        "u2",
+        "u3"
+      ],
+      "coordinates": [],
+      "spatial_dimension": 0,
+      "noise_sigma": 0.0,
+      "allow_explicit_time": false,
+      "domain_context": "Domain background: 4D neural circuit and gene regulatory network dynamics. State variables are anonymous: u0(t), u1(t), u2(t), and u3(t) over time t.",
+      "domain_context_sha256": "6a08efa167d2163982bfe7fa339c00573f922ea8f7a4f16c26ac70402354987d",
+      "train_npz": "datasets/ODE062/train.npz",
+      "train_sha256": "39e1691d7465ef742fabc2e0ea4bbd24f12c896b8c99c3d77902483babee7228",
+      "val_npz": "datasets/ODE062/val.npz",
+      "val_sha256": "e4bc9f215d502be6d0f9c91262524c9cbc721468d263a410f03c469e666c4bb4"
+    }
+  ],
+  "layout": "Each field is stored separately; PDE time axis is last. Split names: train, val, test.",
+  "preprocessing": "Frozen clean observations, noise_sigma=0.0; original quintic spline derivatives and spatial-window projection."
+}

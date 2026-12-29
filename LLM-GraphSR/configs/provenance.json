@@ -1,0 +1,11 @@
+{
+  "protocol": "Fair19 v6 discovery runtime",
+  "source_lock_sha256": "e633310f182e78a1bf9a6054914adbf38cabe0954132b5ec50d396ca1a57680f",
+  "original_runtime_sha256": {
+    "adapters_final.py": "80ea5bb8ba1315bd6af7215287ec40ecc8aa680b60ab168babcf4142b9b4e4a0",
+    "lm_probes_v6.py": "0030e35af82218cf3d441e16f093e727ed68026d7c9659673ad1b9f646c9efaf",
+    "frontend_v6.py": "7bb05bc1b81db159de700bdc11c370d395fbd58f145c2f74bac0786a499a411f",
+    "transport.py": "58cb11e4f7e246eb4e2eb75d04bc2c98b5d62e96aa0ce4032495d3032fa8d2ed"
+  },
+  "note": "Core numerical formulas and metric functions are preserved. Scientific decoding is disabled and omitted. Paths and transport configuration are portable."
+}

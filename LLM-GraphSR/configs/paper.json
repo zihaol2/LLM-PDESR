@@ -1,0 +1,100 @@
+{
+  "settings": {
+    "method_name": "LLM-GraphSR",
+    "prior_level": "D0V1",
+    "rounds": 10,
+    "temperature": 0.6,
+    "early_stop_enabled": false,
+    "allow_nonformal_single_split": false,
+    "compact_prompt": true,
+    "stateless_llm_context": true,
+    "json_mode": true,
+    "frontier_limit": 10,
+    "bootstrap_frontier_limit": 4,
+    "bootstrap_stlsq_thresholds": [
+      0.001,
+      0.01,
+      0.05,
+      0.1,
+      0.5
+    ],
+    "bootstrap_stlsq_iterations": 8,
+    "bootstrap_ridge_alpha": 1e-05,
+    "bootstrap_collinearity_threshold": 0.999,
+    "bootstrap_max_terms": 8,
+    "max_terms": 8,
+    "probe_parameter_values": [
+      -1.0,
+      -0.1,
+      0.1,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "probe_cache_bytes": 2147483648,
+    "probe_cache_dtype": "float32",
+    "probe_rank_floor": 1e-30,
+    "coarse_parameters": [
+      -1.0,
+      -0.1,
+      0.1,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "nonlinear_parameter_bounds": [
+      -20.0,
+      20.0
+    ],
+    "linear_fits_per_field_round": 50,
+    "nonlinear_fits_per_field_round": 100,
+    "reduce_fits_per_field_round": 40,
+    "score_eps": 1e-11,
+    "final_refit_candidates": 5,
+    "final_refit_max_nfev": 200,
+    "new_roots_per_call": 10,
+    "max_new_mechanism_nodes_initialization": 10,
+    "max_new_mechanism_nodes_per_round": 5,
+    "max_wake_dormant_operators_per_round": 5,
+    "core_reduce_enabled": false,
+    "lambda": 0.1,
+    "seed": 4204,
+    "llm_enabled": true,
+    "decode_roles": false,
+    "windows_1d": 40,
+    "noise_sigma": 0.0,
+    "numerical_backend": "compiled_chain",
+    "model": "deepseek-flash-1017",
+    "max_tokens": 16384,
+    "max_input_tokens": 32000,
+    "reference_access": false,
+    "final_rule": "Top-5 Train high-budget VarPro, frozen Val score minimum",
+    "sampling_schedule": "All active graph nodes probed every round; best multiscale parameter variant per parent extension",
+    "parent_extensions_per_queue": 10,
+    "candidate_ranking": "Global independent linear/nonlinear NSGA-II nondominated fronts of (probe_relative_MSE, complexity); boundary complexity then MSE; parent Top-10 generation retained",
+    "queue_schedule": "merge four queues, deduplicate supports, independent Pareto front selection for linear 50 / nonlinear 100",
+    "frontier_scope": "Previous frontier plus all valid current-round fits; complete Archive for recombination",
+    "frontier_rule": "Val Pareto first, then Val score fill to 10; Pareto overflow resolved by Val score",
+    "API_failure_policy": "60s hard deadline; at most 3 retries with 2/4/8s backoff; durable attempt ledger"
+  },
+  "protocol": {
+    "name": "Fair19 v6",
+    "workers": 3,
+    "numerical_threads": 1,
+    "http_timeout_seconds": 60,
+    "max_retries": 3,
+    "backoff_seconds": [
+      2,
+      4,
+      8
+    ],
+    "lm_min_internal_parameters": 2,
+    "lm_outer_iterations": 5,
+    "lm_max_samples": 256
+  },
+  "settings_available": [
+    "wo_llm",
+    "d0v1",
+    "d1v1"
+  ]
+}
