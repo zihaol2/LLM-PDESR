@@ -172,42 +172,26 @@ silently resent; inspect the ledger and use a new output directory if a new
 request is deliberately authorized. A Test claim without a completed evaluation
 is likewise not automatically repeated.
 
-## Evaluation and collection
+## Evaluation
 
-By default the controller evaluates each frozen equation in a fresh process and
-collects results after the queue. To separate the phases, add `--no-evaluate`,
-then run:
+After each experiment, the discovered equations are evaluated on independent test data. The evaluation reports:
 
-```bash
-python -B scripts/evaluate.py --results-dir outputs/models
-python -B scripts/collect_results.py --results-dir outputs/models
-```
+* Jaccard similarity
+* Symbolic Recall (SR)
+* Exact Recovery
+* Test NRMSE
+* LLM calls and token usage
+* Runtime
 
-`per_task_results.csv`, `group_summary.csv`, and `summary.json` contain both the
-original Appendix F.1 and paper F.1+F.2 scores, plus IG-12/OG-7/All-19 and PDE/ODE
-slices. Partial coverage and valid Test counts are explicit. Summaries group by
-setting, model, seed and smoke profile; smoke and paper runs are never averaged
-together. Do not mix duplicate task runs for one group under one collection root.
+Results are automatically collected into `per_task_results.csv`, `group_summary.csv`, and `summary.json`, with separate summaries for different models, experimental settings, and benchmark groups.
 
-F.1 is the original coefficient-free mechanism matcher, including its declared
-GT-group versus unmatched-prediction-atom counting. Tiny nonzero terms are not
-pruned and coefficient signs are not a separate structural condition. SR and
-Jaccard average components within each task, then tasks equally. Exact requires
-all components to be exact. F.2 is only the original restricted OG-PDE2
-two-term Arrhenius rule with the published parameter/test-error thresholds;
-the original terms and the decision remain visible.
+Structural evaluation uses symbolic normalization and mechanism matching. Results with and without the additional algebraic equivalence criterion for OG-PDE2 are reported separately.
 
-Independent Test NRMSE is the paper's **RHS/derivative-target** error, including
-spatial-window projection for PDEs. It is normalized by the original target
-mean-square scale, not a forward-rollout or state-standard-deviation metric.
-Nonfinite/domain-invalid components are missing. A task's Test mean is valid
-only when every component is finite; missing tasks are never replaced by zero.
-No Test or true equation enters fitting, graph expansion or model selection.
+Test NRMSE measures the error of the predicted differential equation relative to the root mean square of the target derivatives. Test data and reference equations are used exclusively for evaluation.
 
-## Reproducibility scope
+## Reproducibility
 
-The ZIP contains original data and portable source/configuration, not historical
-results or responses. API models and numerical libraries can remain
-nondeterministic; successful execution does not promise bitwise replay of a
-remote model. `configs/provenance.json` records the frozen runtime hashes.
-Unit tests and the offline smoke command require no paid service.
+This repository provides the complete equation-discovery implementation, benchmark data, experimental configurations, and evaluation scripts. Historical experiment logs and LLM responses are not included.
+
+Offline tests do not require an API key. LLM-assisted experiments may produce different results across runs due to model nondeterminism.
+
