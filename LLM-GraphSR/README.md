@@ -155,7 +155,7 @@ By default, the discovered equations are evaluated after each completed search. 
 * LLM calls and token usage
 * Runtime
 
-Structural evaluation uses symbolic normalization and mechanism matching. Results with and without the additional algebraic equivalence criterion for OG-PDE2 are reported separately.
+Structural evaluation uses symbolic normalization and mechanism matching. Structural evaluation follows the paper's protocol,including symbolic normalization, mechanism matching, and the additional algebraic equivalence criterion for OG-PDE2.
 
 Test NRMSE measures the prediction error of the differential equation relative to the root mean square of the target derivatives. Invalid test evaluations are reported as missing values rather than zero.
 
