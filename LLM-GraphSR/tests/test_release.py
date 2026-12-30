@@ -249,8 +249,8 @@ class CollectionTests(unittest.TestCase):
             groups = [g for g in result['groups'] if g['slice'] == 'All-19']
             self.assertEqual(len(groups), 2)
             paper = next(g for g in groups if not g['smoke'])
-            self.assertEqual(paper['F1']['J'], .5)
-            self.assertEqual(paper['F1']['denominator'], 2)
+            self.assertEqual(paper['J'], .5)
+            self.assertEqual(paper['denominator'], 2)
             self.assertEqual(paper['expected_tasks'], 19)
             self.assertFalse(paper['complete'])
             self.assertEqual(paper['valid_test_tasks'], 1)
